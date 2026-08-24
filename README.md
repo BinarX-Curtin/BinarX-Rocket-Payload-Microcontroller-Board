@@ -8,6 +8,9 @@ Binar (BIN-ah) is the Noongar word for fireball. We’re a space program, buildi
 
 You can learn more about the Binar Space Program and our BinarX payload development program on our website: https://www.binarspace.com/binarx/.
 
+## Schematic PDF
+If you wish to view the schematic as a PDF file, please download the latest release here: https://github.com/BinarX-Curtin/BinarX-Rocket-Payload-Microcontroller-Board/releases.
+
 ## Fabrication
 If you wish to order your own boards for your own use you can find the Gerber files for manufacturing, bill of materials and schematic PDFs here: https://github.com/BinarX-Curtin/BinarX-Rocket-Payload-Microcontroller-Board/releases.
 
